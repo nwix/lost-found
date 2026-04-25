@@ -1,0 +1,8 @@
+numpy
+opencv-python-headless
+scikit-learn
+mysql-connector-python
+sentence-transformers
+torch
+fastapi
+uvicorn

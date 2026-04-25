@@ -1,0 +1,13 @@
+
+--- TEST SEMANTIC MATCHING ---
+Text 1                    | Text 2                         | Score    | Expected
+--------------------------------------------------------------------------------
+écouteurs apple           | airpods                        | 0.4130   | PASS
+smartphone pomme          | iPhone 13                      | 0.6727   | PASS
+sac à dos rouge           | cartable scolaire couleur rubis | 0.5126   | PASS
+chat perdu                | chien trouvé                   | 0.5169   | FAIL (Too High)
+téléphone samsung         | galaxy s21                     | 0.4120   | PASS
+clés de voiture           | trousseau de clés auto         | 0.9146   | PASS
+portefeuille en cuir      | sac plastique                  | 0.6443   | FAIL (Too High)
+--------------------------------------------------------------------------------
+Passed 5/7 tests.

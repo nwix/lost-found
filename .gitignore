@@ -1,0 +1,24 @@
+# Dépendances Node
+node_modules/
+frontend/node_modules/
+
+# Build de production
+dist/
+build/
+frontend/dist/
+
+# Python - Environnement virtuel et cache
+Matching/venv/
+venv/
+__pycache__/
+*.pyc
+
+# Fichiers d'environnement (Sécurité)
+.env
+.env.local
+
+# IDE et Système
+.cache/
+.vscode/
+.idea/
+.DS_Store
