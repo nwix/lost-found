@@ -24,19 +24,17 @@ services:
       DB_DATABASE: hackathon
       DB_USERNAME: app
       DB_PASSWORD: app
-      AI_SERVICE_URL: http://ai_service:8001
       QR_SECRET: qr_secret
     depends_on:
       - mysql
-      - ai_service
     ports:
       - "8000:8000"
-  ai_service:
-    build:
-      context: ./ai_service
-      dockerfile: Dockerfile
-    ports:
-      - "8001:8001"
+  # ai_service:
+  #   build:
+  #     context: ./ai_service
+  #     dockerfile: Dockerfile
+  #   ports:
+  #     - "8001:8001"
   frontend:
     build:
       context: ./frontend
